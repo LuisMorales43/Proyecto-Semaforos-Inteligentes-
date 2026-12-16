@@ -55,17 +55,7 @@ El flujo principal es: el técnico ajusta la configuración en el panel web, la 
 ## Estructura del repositorio
 
 ```
-docs/            Documentación, reportes de los talleres y material de diseño
-  diseno/        Guía de nomenclatura y enlaces al prototipo
-  reportes/      Reportes de cada taller
-src/
-  simulacion/    Red vial de SUMO, escenarios y scripts de TraCI
-  modelo_ml/     Entrenamiento y predicción del modelo de IA
-  backend/       API en FastAPI
-  web/           Centro de control (React)
-  movil/         App ciudadana (React Native)
-recursos/        Imágenes y datos de tráfico
-pruebas/         Pruebas de la simulación, el backend y la web
+README.md
 ```
 
 ## Integrantes
@@ -81,4 +71,4 @@ Docente: Adrian Eduardo Adame Arroyo.
 
 [Prototipo en Figma: SIM-TJ Prototipo Alta Fidelidad](https://www.figma.com/design/lxIjdvmMxzBzuneFluVk05)
 
-Para recorrerlo, abre el archivo en modo Presentar y elige el flujo "Centro de control" o "App ciudadana".
+Para recorrerlo, abre el archivo en modo Presentar y elige el flujo "Centro de control".
