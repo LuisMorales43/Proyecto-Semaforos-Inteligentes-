@@ -71,9 +71,9 @@ pruebas/         Pruebas de la simulación, el backend y la web
 ## Integrantes
 
 - Luis Mauricio Morales Alcudia, GitHub: [@LuisMorales43](https://github.com/LuisMorales43)
-- Annet Perez Anguiano, GitHub: @usuario-annet
-- Selene Jireh Rojas Sanchez, GitHub: @usuario-selene
-- Luis Angel Torres Mexia, GitHub: @usuario-luis-angel
+- Annet Perez Anguiano, GitHub: [@annet-perez](https://github.com/annet-perez)
+- Selene Jireh Rojas Sanchez, GitHub: [@SeleneRojasSanchez](https://github.com/SeleneRojasSanchez) 
+- Luis Angel Torres Mexia, GitHub: [@Slothfulbean49](https://github.com/Slothfulbean49)
 
 Docente: Adrian Eduardo Adame Arroyo.
 
